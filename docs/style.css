@@ -578,7 +578,7 @@ em { font-style: italic; }
   --o-form: 34px 56px 40px 64px / 48px 36px 60px 40px;
   --grund-dreh: -1.2deg;
   width: 100%;
-  aspect-ratio: 1568 / 958;
+  aspect-ratio: 969 / 592;
   margin: clamp(1.75rem, 4vw, 3rem) 0;
   background: var(--nacht);
 }
@@ -1156,7 +1156,7 @@ body:not(:has(.objekttraeger))::before {      /* Präparat-Flecken hinter den Un
   .besetzung { grid-template-columns: 1fr; }
   .newsletter-vip { grid-template-columns: 1fr; grid-template-areas: "news" "iphone" "vip"; }
   .newsletter-vip--ohne-vip { grid-template-areas: "news" "iphone"; }
-  .organell--show { aspect-ratio: 1; width: min(100%, 440px); margin-inline: auto; }
+  .organell--show { aspect-ratio: 799 / 592; width: 100%; margin-inline: auto; }
   .show-fakten { grid-template-columns: 1fr; }
   .verein { grid-template-columns: 1fr; }
   .verein .organell { margin: 0 auto; width: 78vw; }

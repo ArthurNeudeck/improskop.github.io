@@ -26,7 +26,7 @@ Ansprechperson und Entwickler: Mika. Mit Mika auf **Deutsch** kommunizieren.
 
    Nach freigegebenen Textänderungen: `python3 tools/textcheck.py snapshot`.
 2. **Nach jeder Änderung an CSS oder JS die Versionsnummer erhöhen**: `style.css?v=…`, `script.js?v=…`, `zellen.js?v=…`
-   in allen HTML-Dateien (aktuell `v=20261119-2`). Sonst mischt der Browser neue HTML mit alten Skripten, und die
+   in allen HTML-Dateien (aktuell `v=20261211-1`). Sonst mischt der Browser neue HTML mit alten Skripten, und die
    Seite wird nicht mehr scrollbar.
 3. **Leistung:** Nie `border-radius`, `width`/`height`, `box-shadow` oder `filter` animieren. Bewegung nur über `transform`/`opacity`.
    Das Animieren der Zellform war der Grund, warum die Seite auf Handys mit 11 statt 60 Bildern/s lief.
@@ -43,7 +43,7 @@ docs/                 ← wird veröffentlicht
   zellen.js           nur Startseite: Kamera, Zeitachse, Blender-Bildfolge, Sparmodus
   media/              optimierte Bilder, nach Thema sortiert:
     marke/            Logos, Favicons, og-vorschau.jpg (neutrale Linkvorschau)
-    shows/JJJJ-MM-name/  Plakate je Show (z. B. 2026-12-bescherung/ mit quer-*, quadrat-*, og.jpg)
+    shows/JJJJ-MM-name/  Plakate je Show (z. B. 2026-12-bescherung/ mit quer-*, mobil-*, og.jpg)
     rueckblick/  verein/  spiele/ (Funsection)  shop/
   media/outro/        Blender-Bildfolge: quer/ (1600×900), hoch/ (900×1600), *-leicht/ (60 %, jedes 2. Bild),
                       linse-quer.json / linse-hoch.json (Lage der Linse in jedem Bild)
@@ -112,7 +112,7 @@ Weitere Mechanik:
 ## Inhalte pflegen
 - **Nächste Show:** Showname und Datum stehen an **drei** Stellen in `docs/index.html`: im Show-Panel (`.show__name`, `.show__datum`),
   in der `.show-leiste` (Kurzform „Fr., 18. Dez. 2026, 19:30 Uhr“, sonst bricht sie auf dem Handy um) und in der Zelle `#zelle-1`.
-  `#zelle-1` ist der ausführliche Show-Bereich (Bild `.organell--show` quer/quadratisch, `.show-fakten`, `.show-text`, Ticket-Button).
+  `#zelle-1` ist der ausführliche Show-Bereich (Bild `.organell--show` quer, auf dem Handy `mobil-*`, `.show-fakten`, `.show-text`, Ticket-Button).
   Dazu passen: Open Graph (`og:*`, Bild `media/shows/<show>/og.jpg`) und das Event-JSON-LD im `<head>`.
 - **Nach einer Show:** Sie wird „Letzte Aufführung“ (`#shows`) und kommt zusätzlich **oben** ins Archiv „Vergangene Shows“
   in der Rückblicke-Zelle (`.archiv-show`: Plakat als `.organell--archiv` mit `--seiten` = Seitenverhältnis, Titel, Datum, Text;
@@ -155,7 +155,9 @@ Weitere Mechanik:
   - „nachfolgenen“
   - „wir eindrucksvoll“ (wie)
 - Nächste Show: **Hanna & Max: Bescherung, Freitag, 18. Dezember 2026**, Türöffnung 19:00, Beginn 19:30 (Countdown bis 19:30).
-  Gäste nie namentlich nennen. Originale in `originale/show/2026/xmas/`.
+  Gäste (seit 11.12.2026 freigegeben): Matthias Baumann, Émile Steiner und Kim Neudeck; sie bringen die Geschenke mit (Lieder, Gedichte, Theatersport-Spiele), nicht das Publikum.
+  Originale in `originale/shows/2026-12-bescherung/`; fertige Bilder für Eventfrog (969×592) und Instagram (1080×865) in `export/`.
+  Das Plakat gibt es nur in 739×592; quer/mobil sind links mit dem roten Verlauf verlängert.
 - VIP-Sitzplätze (Newsletter-Zelle und Q&A) sind auskommentiert, bis bestätigt ist, dass es sie bei dieser Show gibt.
   Beim Wiedereinblenden die Klasse `newsletter-vip--ohne-vip` entfernen.
 - „Letzte Aufführung“ und Archiv-Eintrag Neujahrsgeschichten (31.01.2026) sind bewusst kurz und nennen nur belegte Fakten; ein längerer Text fehlt noch.

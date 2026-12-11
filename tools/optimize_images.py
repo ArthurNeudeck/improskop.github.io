@@ -19,9 +19,8 @@ BILDER = {
     # Shows (je Show ein Ordner: JJJJ-MM-name)
     "shows/2025-10-zu-besuch/Showposter_25_1.png": ("shows/2025-10-zu-besuch/plakat", [480, 960]),
     "shows/2026-01-neujahr/hanna & Max.png": ("shows/2026-01-neujahr/plakat", [800, 1600, 1920]),
-    # Bescherung: erzeugt mit cwebp -q 82 -sharp_yuv (Schrift bleibt schaerfer als mit Blender)
-    "shows/2026-12-bescherung/hum-2026-xmas-eventfrog.png": ("shows/2026-12-bescherung/quer", [800, 1568]),
-    "shows/2026-12-bescherung/hum-2026-xmas-online.png": ("shows/2026-12-bescherung/quadrat", [540, 1080]),
+    # Bescherung: von Hand erzeugt (hum-2026-xmas-online-new.png links mit dem roten Verlauf verlaengert,
+    # dann cwebp -q 82 -sharp_yuv), deshalb nicht in dieser Liste: quer-800/969, mobil-540/799, og.jpg
     # Verein
     "verein/DRAUSSEN_HM_Lachen.png": ("verein/hanna-max-lachen", [640, 908]),
     "verein/HuM_Txt2.JPG": ("verein/arthur-lea", [640, 1280]),
